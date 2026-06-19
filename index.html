@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mobile Mechanics Wanted — DMV | We Bring the Customers</title>
+<meta name="description" content="Experienced mobile mechanics in DC, Maryland & Virginia: we book the jobs, you turn the wrenches. Set your own schedule, get paid weekly. Apply in 2 minutes.">
+<style>
+  :root{
+    --ink:#0e1116; --bg:#0e1116; --card:#161b22; --line:#2a313c;
+    --accent:#ff7a18; --accent2:#ffb547; --muted:#9aa4b2; --white:#f5f7fa;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--bg);color:var(--white);line-height:1.55;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:760px;margin:0 auto;padding:0 22px}
+  a{color:inherit}
+  /* ---- hero ---- */
+  .hero{position:relative;text-align:center;padding:70px 0 56px;overflow:hidden;
+    background:radial-gradient(1200px 500px at 50% -10%, rgba(255,122,24,.18), transparent 60%);}
+  .hero-img{width:100%;max-width:560px;border-radius:18px;margin:0 auto 30px;display:block;
+    border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.45)}
+  .badge{display:inline-block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--accent2);border:1px solid var(--line);border-radius:999px;padding:6px 14px;margin-bottom:18px}
+  h1{font-size:clamp(30px,6vw,48px);line-height:1.08;font-weight:800;letter-spacing:-.02em}
+  h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;
+    background-clip:text;color:transparent}
+  .sub{font-size:clamp(16px,2.6vw,20px);color:var(--muted);max-width:540px;margin:18px auto 30px}
+  .cta{display:inline-block;background:linear-gradient(90deg,var(--accent),var(--accent2));color:#1a1200;
+    font-weight:800;font-size:18px;text-decoration:none;padding:16px 34px;border-radius:12px;
+    box-shadow:0 10px 30px rgba(255,122,24,.35);transition:transform .12s ease}
+  .cta:hover{transform:translateY(-2px)}
+  .cta-note{display:block;color:var(--muted);font-size:13px;margin-top:12px}
+  /* ---- sections ---- */
+  section{padding:48px 0}
+  h2{font-size:clamp(22px,4vw,30px);font-weight:800;text-align:center;margin-bottom:8px;letter-spacing:-.01em}
+  .lead{text-align:center;color:var(--muted);max-width:520px;margin:0 auto 34px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+  .card .ic{font-size:26px;margin-bottom:10px}
+  .card h3{font-size:17px;margin-bottom:6px}
+  .card p{color:var(--muted);font-size:15px}
+  /* ---- requirements ---- */
+  .req{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 26px 10px}
+  .req li{list-style:none;padding:12px 0 12px 34px;position:relative;border-bottom:1px solid var(--line);font-size:16px}
+  .req li:last-child{border-bottom:none}
+  .req li::before{content:"✓";position:absolute;left:0;top:11px;color:var(--accent);font-weight:900}
+  .req .soft{color:var(--muted);font-size:14px;display:block;margin-top:2px}
+  /* ---- steps ---- */
+  .steps{counter-reset:s;display:grid;gap:14px}
+  .step{display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--line);
+    border-radius:12px;padding:18px}
+  .step .n{counter-increment:s;flex:0 0 36px;height:36px;width:36px;border-radius:50%;
+    background:linear-gradient(90deg,var(--accent),var(--accent2));color:#1a1200;font-weight:800;
+    display:grid;place-items:center}
+  .step .n::before{content:counter(s)}
+  .step h3{font-size:16px;margin-bottom:3px}
+  .step p{color:var(--muted);font-size:15px}
+  /* ---- closing cta ---- */
+  .final{text-align:center;background:radial-gradient(900px 400px at 50% 120%, rgba(255,122,24,.16), transparent 60%);
+    border-top:1px solid var(--line)}
+  footer{text-align:center;color:var(--muted);font-size:13px;padding:30px 0 50px}
+</style>
+</head>
+<body>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero">
+    <div class="wrap">
+      <!-- Replace with your Higgsfield ad image (saved in /ads). -->
+      <img class="hero-img" src="hero.jpg" alt="Mobile mechanic working on a vehicle">
+      <span class="badge">Now hiring · DC · Maryland · Virginia</span>
+      <h1>We bring the customers.<br><span class="grad">You turn the wrenches.</span></h1>
+      <p class="sub">A growing DMV mobile-mechanic service is looking for experienced,
+        reliable mechanics. Set your own schedule, skip the marketing, get paid weekly.</p>
+      <a class="cta" href="#apply">Apply in 2 minutes →</a>
+      <span class="cta-note">No résumé needed. Quick application.</span>
+    </div>
+  </header>
+
+  <!-- ============ WHY ============ -->
+  <section>
+    <div class="wrap">
+      <h2>Why work with us</h2>
+      <p class="lead">You're great with cars, not with chasing leads and running ads.
+        That's our job. Here's the deal.</p>
+      <div class="grid">
+        <div class="card"><div class="ic">📅</div><h3>Your schedule</h3>
+          <p>Take the jobs you want, when you want them. No shifts, no boss.</p></div>
+        <div class="card"><div class="ic">📲</div><h3>We find the customers</h3>
+          <p>We handle the ads, calls, and booking. You just show up and do the work.</p></div>
+        <div class="card"><div class="ic">💵</div><h3>Paid weekly</h3>
+          <p>Per-job pay, clear splits, no surprises. You keep the majority of the labor.</p></div>
+        <div class="card"><div class="ic">🚗</div><h3>Stay independent</h3>
+          <p>Work as a 1099 contractor under your own name. We're the dispatch, not the boss.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REQUIREMENTS ============ -->
+  <section>
+    <div class="wrap">
+      <h2>What we're looking for</h2>
+      <p class="lead">If most of these are a "yes," you're a fit. A couple of "not yet" answers are okay.</p>
+      <ul class="req">
+        <li>3+ years of professional mechanic experience
+          <span class="soft">ASE certification is a plus, not required.</span></li>
+        <li>Your own tools and reliable transportation</li>
+        <li>Comfortable with mobile jobs — brakes, batteries, diagnostics, oil, more</li>
+        <li>Willing to carry your own liability insurance
+          <span class="soft">Don't have it yet? We'll point you to a cheap policy.</span></li>
+        <li>Able to work as a 1099 independent contractor</li>
+        <li>Based in or near DC, Maryland, or Virginia</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section>
+    <div class="wrap">
+      <h2>How it works</h2>
+      <div class="steps">
+        <div class="step"><div class="n"></div><div><h3>Apply</h3>
+          <p>Fill out the 2-minute form below. We review every application.</p></div></div>
+        <div class="step"><div class="n"></div><div><h3>Quick call</h3>
+          <p>If it's a fit, we text you and have a short call to go over how jobs work.</p></div></div>
+        <div class="step"><div class="n"></div><div><h3>Get jobs</h3>
+          <p>We send you booked customers in your area. You do the work, get paid.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FINAL CTA ============ -->
+  <section class="final" id="apply">
+    <div class="wrap">
+      <h2>Ready to get more jobs?</h2>
+      <p class="lead">Tell us about yourself. If you're a fit, you'll hear from us this week.</p>
+      <!-- TODO: swap this mailto for your Google Form LIVE link once created (better UX) -->
+      <a class="cta" href="mailto:ashtondcmarvels@gmail.com?subject=Mechanic%20Application%20-%20DMV&body=Name%3A%0APhone%3A%0AYears%20experience%3A%0ACity%2Farea%3A%0AOwn%20tools%20%26%20vehicle%3F%0AHave%20liability%20insurance%3F%0AWhat%20work%20you%27re%20confident%20on%3A">Start application →</a>
+      <span class="cta-note">Takes about 2 minutes · No résumé required</span>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <!-- TODO: swap email for your Google Voice number once set up -->
+      Beltway Mobile Mechanics · Mobile mechanic service · DC · MD · VA<br>
+      Questions? Email <a href="mailto:ashtondcmarvels@gmail.com" style="color:var(--accent2)">ashtondcmarvels@gmail.com</a>
+    </div>
+  </footer>
+
+</body>
+</html>
